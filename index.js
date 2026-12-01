@@ -8,3 +8,8 @@ function getComputerChoice(){
     return 'paper'
   }
 }
+
+function getHumanChoice(){
+  const userChoice = prompt("Input your choice: Rock, Paper or Scissors").toLowerCase()
+  return userChoice
+}
