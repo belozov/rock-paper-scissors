@@ -25,3 +25,32 @@ function playRound(computer, human){
   if (human == 'paper'  && computer=='scissors') return 'computer wins'
   if (human == 'scissors'  && computer=='rock') return 'computer wins'
 }
+
+let humanScore = 0
+let computerScore = 0
+
+for ( let i = 0; i < 5; i++ ){
+  let human = getHumanChoice()
+  let computer = getComputerChoice()
+  let result = playRound(computer, human);
+
+    console.log(`computer:${computer}`)
+    console.log(`human:${human}`)
+    console.log(result)
+
+  if (result == 'human wins') a++
+  else if (result == 'computer wins') b++
+}
+if(humanScore>computerScore){
+  const advantage = humanScore-computerScore
+  console.log(`human won with ${advantage} points advantage!`)
+  console.log(`human: ${humanScore} points`)
+  console.log(`computer: ${computerScore} points`)
+
+}else if(computerScore>humanScore){
+  const advantage = humanScore-computerScore
+  console.log(`computer won with ${advantage} points advantage!`)
+  console.log(`human: ${humanScore} points`)
+  console.log(`computer: ${computerScore} points`)
+} else console.log('its a tie!')
+
